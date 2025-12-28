@@ -1,0 +1,13 @@
+{
+  "cucumberautocomplete.steps": [
+    "tests/step-definitions/**/*.ts",
+    "tests/step-definitions/ui/**/*.ts",
+    "tests/step-definitions/api/**/*.ts"
+  ],
+  "cucumberautocomplete.syncfeatures": "tests/features/**/*.feature",
+  "cucumberautocomplete.strictGherkinCompletion": true,
+  "cucumberautocomplete.smartSnippets": true,
+  "cucumberautocomplete.stepsInvariants": true,
+  "cucumberautocomplete.skipDocStringsFormat": true,
+  "cucumberautocomplete.onSave": "generate"
+}

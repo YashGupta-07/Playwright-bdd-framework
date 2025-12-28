@@ -1,0 +1,28 @@
+stages:
+  - test
+  - report
+
+variables:
+  NODE_ENV: test
+
+test_bdd:
+  stage: test
+  image: mcr.microsoft.com/playwright:v1.57.0-focal
+  script:
+    - npm ci
+    - npx playwright install --with-deps
+    - npm run bdd:test
+  artifacts:
+    paths:
+      - allure-results
+    when: always
+
+generate_report:
+  stage: report
+  image: mcr.microsoft.com/playwright:v1.57.0-focal
+  script:
+    - npm run allure:generate
+  artifacts:
+    paths:
+      - allure-report
+    when: always

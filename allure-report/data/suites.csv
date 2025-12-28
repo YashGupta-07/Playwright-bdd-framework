@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2244","Login with valid credentials","","2025-12-28","failed","2025-12-28","","Login with valid credentials","",""
+"","4841","Successful login with valid credentials (duplicate for parallel test)","","2025-12-28","passed","2025-12-28","","Successful login with valid credentials (duplicate for parallel test)","",""
+"","5986","Successful login with valid credentials","","2025-12-28","passed","2025-12-28","","Successful login with valid credentials","",""
+"","2374","Login with invalid credentials","","2025-12-28","failed","2025-12-28","","Login with invalid credentials","",""
